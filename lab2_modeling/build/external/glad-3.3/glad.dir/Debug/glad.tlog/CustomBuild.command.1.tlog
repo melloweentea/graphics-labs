@@ -1,0 +1,10 @@
+^C:\USERS\PAM\DESKTOP\CODE\UNI\GRAPHICS\LAB2_MODELING\EXTERNAL\GLAD-3.3\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Pam/Desktop/code/uni/graphics/lab2_modeling -BC:/Users/Pam/Desktop/code/uni/graphics/lab2_modeling/build --check-stamp-file C:/Users/Pam/Desktop/code/uni/graphics/lab2_modeling/build/external/glad-3.3/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

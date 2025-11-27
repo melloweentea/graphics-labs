@@ -1,0 +1,10 @@
+^C:\USERS\PAM\DESKTOP\CODE\UNI\GRAPHICS\LAB0\BUILD\CMAKEFILES\C8AC36A0A01A9B8C2B561C6897A4A01B\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Pam/Desktop/code/uni/graphics/lab0 -BC:/Users/Pam/Desktop/code/uni/graphics/lab0/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Pam/Desktop/code/uni/graphics/lab0/build/lab0.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

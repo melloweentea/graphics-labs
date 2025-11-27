@@ -1,0 +1,10 @@
+^C:\USERS\PAM\DESKTOP\CODE\UNI\GRAPHICS\LAB2_MODELING\BUILD\CMAKEFILES\7723DCAB2198D1D3E6630C348BB20E09\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Pam/Desktop/code/uni/graphics/lab2_modeling -BC:/Users/Pam/Desktop/code/uni/graphics/lab2_modeling/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Pam/Desktop/code/uni/graphics/lab2_modeling/build/lab2.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

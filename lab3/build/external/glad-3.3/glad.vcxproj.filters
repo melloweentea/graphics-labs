@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Pam\Desktop\code\uni\graphics\lab3\external\glad-3.3\src\gl.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\Pam\Desktop\code\uni\graphics\lab3\external\glad-3.3\include\glad\gl.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Pam\Desktop\code\uni\graphics\lab3\external\glad-3.3\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{BF898F39-39DE-358E-AA72-88EF2425D0AB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{CEF24CD3-25E5-3EED-A0F9-E32E2B1FFC81}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

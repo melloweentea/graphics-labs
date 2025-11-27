@@ -1,0 +1,9 @@
+C:/Users/Pam/Desktop/code/uni/graphics/lab2/build/CMakeFiles/lab2_building.dir
+C:/Users/Pam/Desktop/code/uni/graphics/lab2/build/CMakeFiles/lab2_skybox.dir
+C:/Users/Pam/Desktop/code/uni/graphics/lab2/build/CMakeFiles/lab2.dir
+C:/Users/Pam/Desktop/code/uni/graphics/lab2/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Pam/Desktop/code/uni/graphics/lab2/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/Pam/Desktop/code/uni/graphics/lab2/build/external/glad-3.3/CMakeFiles/glad.dir
+C:/Users/Pam/Desktop/code/uni/graphics/lab2/build/external/glad-3.3/CMakeFiles/ALL_BUILD.dir
+C:/Users/Pam/Desktop/code/uni/graphics/lab2/build/external/glfw-3.1.2/CMakeFiles/ALL_BUILD.dir
+C:/Users/Pam/Desktop/code/uni/graphics/lab2/build/external/glfw-3.1.2/src/CMakeFiles/glfw.dir
